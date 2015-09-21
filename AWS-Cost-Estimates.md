@@ -15,8 +15,14 @@ Monthly estimate of AWS costs, broken down by service.
 <sup>2</sup>Assuming 250 courses on average are transferred to other storage providers every month.
 
 ### Service that still needed to be estimated
+
+S3 and the data transfer costs associated with that will form the bulk of our costs.
+But we use the following services as well, to a small extent.
+
 * [RDS](https://aws.amazon.com/rds/pricing/)
+* [ECS](https://aws.amazon.com/ec2/pricing/)
 * [Lambda](https://aws.amazon.com/lambda/pricing)
+* [AWS API Gateway](https://aws.amazon.com/api-gateway/pricing/)
 * [Cloudfront](https://aws.amazon.com/lambda/pricing/)
 * [SNS](https://aws.amazon.com/sns/pricing/)
 * [Route53](https://aws.amazon.com/route53/pricing/) (if required)
