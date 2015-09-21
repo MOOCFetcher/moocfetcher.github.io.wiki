@@ -6,6 +6,7 @@
 **Total: $150**
 
 <sup>1</sup>Assuming storage for 4Gb per course, for 500 courses.
+
 <sup>2</sup>Assuming 250 courses on average are transferred to other storage providers every month.
 
 
