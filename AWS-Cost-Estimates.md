@@ -11,7 +11,7 @@ Monthly estimate of AWS costs, broken down by service.
 
 <sup>2</sup>Assuming 250 courses on average are transferred to other storage providers every month.
 
-### Service still needed to be estimated
+### Service that still needed to be estimated
 * RDS
 * Lambda
 * Cloudfront
