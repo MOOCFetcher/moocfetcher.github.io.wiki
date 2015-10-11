@@ -1,1 +1,1 @@
-Course Catalog
+Course Catalog goes here
