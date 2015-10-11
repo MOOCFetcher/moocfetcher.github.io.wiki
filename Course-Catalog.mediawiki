@@ -11,7 +11,7 @@ To start off we are looking at degree programs in Delhi University and identifyi
 |-
 | BA (Philosophy)
 |
-* [https://www.coursera.org/learn/philosophy Introduction to Philosophy]
-* [https://www.coursera.org/learn/modern-postmodern-1 The Modern and the Postmodern (Part 1)]
-* [https://www.coursera.org/learn/modern-postmodern-2 The Modern and the Postmodern (Part 2)]
+* [https://www.coursera.org/learn/philosophy Introduction to Philosophy]<br/>''University of Edinburgh''
+* [https://www.coursera.org/learn/modern-postmodern-1 The Modern and the Postmodern (Part 1)]<br/>''Wesleyan University''
+* [https://www.coursera.org/learn/modern-postmodern-2 The Modern and the Postmodern (Part 2)]<br/>''Wesleyan University''
 |}
