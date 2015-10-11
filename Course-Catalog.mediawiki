@@ -1,0 +1,17 @@
+One of the ideas behind MOOCFetcher is to identify degree programs and courses being taught in regular universities and identify MOOCs that correspond to them. These courses will then be included as part of our curated course catalog, which can be made available for offline viewing.
+
+To start off we are looking at degree programs in Delhi University and identifying MOOCs that are relevant.
+
+=== References ===
+* ''TODO: Include link to all the courses being taught at Delhi University''
+
+{|
+! Course in DU
+! Similar Courses on Coursera
+|-
+| BA (Philosophy)
+|
+* [https://www.coursera.org/learn/philosophy Introduction to Philosophy]
+* [https://www.coursera.org/learn/modern-postmodern-1 The Modern and the Postmodern (Part 1)]
+* [https://www.coursera.org/learn/modern-postmodern-2 The Modern and the Postmodern (Part 2)]
+|}
