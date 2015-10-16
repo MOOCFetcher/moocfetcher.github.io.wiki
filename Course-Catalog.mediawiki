@@ -14,4 +14,13 @@ To start off we are looking at degree programs in Delhi University and identifyi
 * [https://www.coursera.org/learn/philosophy Introduction to Philosophy]<br/>''University of Edinburgh''
 * [https://www.coursera.org/learn/modern-postmodern-1 The Modern and the Postmodern (Part 1)]<br/>''Wesleyan University''
 * [https://www.coursera.org/learn/modern-postmodern-2 The Modern and the Postmodern (Part 2)]<br/>''Wesleyan University''
+|- 
+| BA (Psychology)
+| 
+* [https://www.coursera.org/course/intropsych]<br/> ' ' University Of Toronto ' ' 
+* [https://www.coursera.org/course/psy]<br/> ' ' Georgia Institute of Technology ' '
+* [https://www.coursera.org/course/stats1]<br/> ' ' Princeton University ' '
+* [https://www.coursera.org/course/socialpsychology]<br/> ' 'Wesleyn University ' '
+* [https://www.coursera.org/learn/positive-psychology]<br/> ' ' The University Of North Carolina at Chapel Hill ' ' 
+* [https://www.coursera.org/learn/influencing-people]<br/> ' ' University Of Michigan ' '
 |}
