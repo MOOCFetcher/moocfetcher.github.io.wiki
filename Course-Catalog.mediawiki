@@ -1,4 +1,4 @@
-One of the ideas behind MOOCFetcher is to identify degree programs or courses being taught in regular universities, and identify MOOCs that correspond to them. These courses will then be included as part of our curated course catalog, which can be made available for offline viewing.
+|One of the ideas behind MOOCFetcher is to identify degree programs or courses being taught in regular universities, and identify MOOCs that correspond to them. These courses will then be included as part of our curated course catalog, which can be made available for offline viewing.
 
 To start off we are looking at degree programs in Delhi University and identifying MOOCs that are relevant.
 
