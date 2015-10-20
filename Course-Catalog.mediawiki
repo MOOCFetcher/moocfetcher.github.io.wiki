@@ -24,3 +24,16 @@ To start off we are looking at degree programs in Delhi University and identifyi
 * [https://www.coursera.org/learn/positive-psychology]<br/> ' ' The University Of North Carolina at Chapel Hill ' ' 
 * [https://www.coursera.org/learn/influencing-people]<br/> ' ' University Of Michigan ' '
 |}
+|-
+| BA (Economics)
+|
+* [https://www.coursera.org/learn/food-beverage-management]<br/> ' ' IE Business School ' '
+* [https://www.coursera.org/course/money]<br/> ' ' Columbia University ' '
+* [https://www.coursera.org/course/money2]<br/> ' ' Columbia University ' '
+* [https://www.coursera.org/course/steinmicro]<br/> ' ' University Of Pennsylvania ' '
+* [https://www.coursera.org/course/macroeconomics]<br/> ' ' University Of California ' '
+* [https://www.coursera.org/learn/principles-of-macroeconomics]<br/> ' ' University Of California ' '
+* [https://www.coursera.org/learn/accounting-analytics]<br/> ' ' University Of Pennsylvania ' '
+* [https://www.coursera.org/course/whartonaccounting]<br/> ' ' University Of Pennsylvania ' '
+* [https://www.coursera.org/course/corpfinance]<br/> ' ' IESE Business School ' '
+|}
