@@ -35,4 +35,57 @@ To start off we are looking at degree programs in Delhi University and identifyi
 * [https://www.coursera.org/learn/accounting-analytics]<br/> ' ' University Of Pennsylvania ' '
 * [https://www.coursera.org/course/whartonaccounting]<br/> ' ' University Of Pennsylvania ' '
 * [https://www.coursera.org/course/corpfinance]<br/> ' ' IESE Business School ' '
+|-
+| BA (English)
+|
+* [https://www.coursera.org/course/composition]<br/> '' Duke University''
+|-
+| BA (Sociology)
+|
+* [https://www.coursera.org/course/soc101]<br/> '' Princeton University ''
+|-
+| Environmental Studies
+|
+* [https://www.coursera.org/course/globalenvmanangement]<br/> '' Technical University Of Denmark''
+* [https://www.coursera.org/learn/environmental-law]<br/> '' The University Of North Carolina at Chapel Hill ''
+* [https://www.coursera.org/learn/sustainable-development]<br/> '' Columbia University ''
+|-
+| BA (Journalism)
+|
+* [https://www.coursera.org/learn/public-speaking]<br/> '' University Of Washington ''
+* [https://www.coursera.org/learn/advanced-writing]<br/> '' University Of California ''
+* [https://www.coursera.org/learn/social-imc]<br/> '' North Western University ''
+|-
+| B.Sc (Computer Science)
+|
+* [https://www.coursera.org/learn/data-manipulation]<br/> '' University Of Washington ''
+* [https://www.coursera.org/learn/html-css-javascript-for-web-developers]<br/> '' The Hong Kong University Of Science & Technology ''
+* [https://www.coursera.org/learn/java-programming]<br/> '' Duke University ''
+* [https://www.coursera.org/learn/introduction-to-software-product-management]<br/> '' University Of Alberta ''
+* [https://www.coursera.org/learn/data-science-course]<br/> '' John Hopkins University  ''
+* [https://www.coursera.org/learn/java-programming-design-principles]<br/> '' Duke University ''
+* [https://www.coursera.org/learn/machine-learning]<br/> '' Stanford University ''
+* [https://www.coursera.org/learn/python]<br/> '' University Of Michigan ''
+* [https://www.coursera.org/learn/object-oriented-java]<br/> '' University Of California at San Diego ''
+* [https://www.coursera.org/learn/introjava]<br/> '' Universidad Nacional Autonoma De Mexico ''
+* [https://www.coursera.org/learn/arduino-platform]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/html]<br/> '' University Of Michigan ''
+|-
+| B.Sc (Forensic Science)
+|
+* [https://www.coursera.org/course/ntufsc]<br/> '' Nayang Technological University, Singapore ''
+* [https://www.coursera.org/course/forensicaccounting]<br/> '' West Virginia University ''
+|-
+| B.Sc (Biochemistry)
+|
+* [https://www.coursera.org/course/bioinform]<br/> '' John Hopkins University ''
+* [https://www.coursera.org/learn/genetics-society]<br/> '' American Museum Of Natural History ''
+* [https://www.coursera.org/learn/bioinformatics-methods-1]<br/> '' University Of Toronto ''
+* [https://www.coursera.org/learn/bioinformatics-methods-2]<br/> '' University Of Toronto ''
+* [https://www.coursera.org/learn/genes]<br/> '' University Of Maryland at College Park ''
+|-
+| B.Sc (Biomedical Science)
+|
+* [https://www.coursera.org/course/nanotech]<br/> '' Rice University ''
+* [https://www.coursera.org/learn/physiology]<br/> '' Duke University ''
 |}
