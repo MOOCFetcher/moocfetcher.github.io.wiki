@@ -23,7 +23,7 @@ To start off we are looking at degree programs in Delhi University and identifyi
 * [https://www.coursera.org/course/socialpsychology]<br/> ' 'Wesleyn University ' '
 * [https://www.coursera.org/learn/positive-psychology]<br/> ' ' The University Of North Carolina at Chapel Hill ' ' 
 * [https://www.coursera.org/learn/influencing-people]<br/> ' ' University Of Michigan ' '
-|}
+|
 |-
 | BA (Economics)
 |
