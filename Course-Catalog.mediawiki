@@ -88,4 +88,76 @@ To start off we are looking at degree programs in Delhi University and identifyi
 |
 * [https://www.coursera.org/course/nanotech]<br/> '' Rice University ''
 * [https://www.coursera.org/learn/physiology]<br/> '' Duke University ''
+|-
+| B.Sc (Chemistry)
+|
+* [https://www.coursera.org/learn/general-chemistry]<br/> '' Rice University ''
+* [https://www.coursera.org/learn/physical-chemistry]<br/> '' University Of Manchester ''
+* [https://www.coursera.org/learn/advanced-chemistry]<br/> '' University Of Kentucky ''
+* [https://www.coursera.org/learn/wharton-operations-analytics]<br/> '' University Of Pennsylvania ''
+* [https://www.coursera.org/learn/statistical-thermodynamics]<br/> '' University Of Minnesota ''
+|-
+| B.Sc (Food Technology)
+|
+* [https://www.coursera.org/learn/food-beverage-management]<br/> '' Universita Bocconi ''
+|-
+| B.Sc (Zoology)
+|
+* [https://www.coursera.org/learn/physiology]<br/> '' Duke University ''
+* [https://www.coursera.org/learn/diabetes]<br/> '' University Of Copenhagen ''
+* [https://www.coursera.org/learn/synapses]<br/> '' Hebrew University Of Jerusalem ''
+* [https://www.coursera.org/learn/epidemics]<br/> '' The Pennsylvania State University ''
+* [https://www.coursera.org/learn/reproductive-health]<br/> '' North Western University ''
+* [https://www.coursera.org/learn/health-for-all]<br/> '' John Hopkins University ''
+* [https://www.coursera.org/learn/experimental-methods]<br/> '' Icahn School Of Medicine at Mount Sinai ''
+* [https://www.coursera.org/learn/global-health]<br/> '' University Of Copenhagen ''
+* [https://www.coursera.org/learn/epidemic-pandemic-outbreak]<br/> '' University Of Pittsburgh ''
+* [https://www.coursera.org/learn/ebola-virus]<br/> '' Emory University ''
+* [https://www.coursera.org/learn/teaching-evolution]<br/> '' American University Of Natural History ''
+|-
+| BA (Business Economics)
+|
+* [https://www.coursera.org/learn/introduction-to-math]<br/> '' Hebrew University Of Jerusalem ''
+* [https://www.coursera.org/learn/accounting-analytics]<br/> '' University Of Pennsylvania ''
+* [https://www.coursera.org/learn/advanced-business-strategy]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/advanced-calculus]<br/> '' Ohio State University ''
+* [https://www.coursera.org/learn/biostatistics]<br/> '' John Hopkins University ''
+* [https://www.coursera.org/learn/business-growth-strategy]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/businessinsociety]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/business-of-social]<br/> '' North Western University ''
+* [https://www.coursera.org/learn/business-writing]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/calculus1]<br/> '' ESSEC Business School ''
+* [https://www.coursera.org/learn/case-studies-business-analytics-accenture]<br/> '' Ohio State University ''
+* [https://www.coursera.org/learn/competitivestrategy]<br/> '' Ludwig-Maximilians-Universitat-Munchen ''
+* [https://www.coursera.org/learn/corporate-finance]<br/> '' University Of Illinois at Urbana-Chaimpaign '' 
+* [https://www.coursera.org/learn/economic-policy]<br/> '' IE Business School ''
+* [https://www.coursera.org/learn/energy-business]<br/> '' University Of Colorado System ''
+* [https://www.coursera.org/learn/entrepreneurial-thinking]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/erasmus-econometrics]<br/> '' Erasmus University Rotterdam ''
+* [https://www.coursera.org/learn/financial-engineering-1]<br/> '' Columbia University ''
+* [https://www.coursera.org/learn/financial-engineering-2]<br/> '' Columbia University '' 
+* [https://www.coursera.org/learn/foundations-business-strategy]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/introduccion-al-calculo]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/managingmoney]<br/> '' University Of California at Irvine ''
+|-
+| BA (History)
+|
+* [https://www.coursera.org/learn/big-history]<br/> '' Macquire University ''
+* [https://www.coursera.org/learn/modern-world]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/modern-world-2]<br/> '' University Of Virginia ''
+|-
+| B.Sc (Physics)
+|
+* [https://www.coursera.org/learn/astro]<br/> '' University Of Arizona ''
+* [https://www.coursera.org/learn/astrobiology]<br/> '' The University Of Edinburgh ''
+* [https://www.coursera.org/learn/basic-statistics]<br/> '' University Of Amsterdam ''
+* [https://www.coursera.org/learn/big-bang]<br/> '' The University Of Tokyo ''
+|-
+| B.Sc (Home Science)
+|
+* [https://www.coursera.org/learn/childnutrition]<br/> '' Stanford University ''
+|-
+| Poetry
+|
+* [https://www.coursera.org/learn/poetry-workshop]<br/> '' California Institute Of Arts ''
 |}
