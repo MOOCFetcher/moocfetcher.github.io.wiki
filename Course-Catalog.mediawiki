@@ -17,147 +17,139 @@ To start off we are looking at degree programs in Delhi University and identifyi
 |- 
 | BA (Psychology)
 | 
-* [https://www.coursera.org/course/intropsych]<br/> ' ' University Of Toronto ' ' 
-* [https://www.coursera.org/course/psy]<br/> ' ' Georgia Institute of Technology ' '
-* [https://www.coursera.org/course/stats1]<br/> ' ' Princeton University ' '
-* [https://www.coursera.org/course/socialpsychology]<br/> ' 'Wesleyn University ' '
-* [https://www.coursera.org/learn/positive-psychology]<br/> ' ' The University Of North Carolina at Chapel Hill ' ' 
-* [https://www.coursera.org/learn/influencing-people]<br/> ' ' University Of Michigan ' '
+* [https://www.coursera.org/course/intropsych Introduction To Psychology]<br/> '' University Of Toronto '' 
+* [https://www.coursera.org/course/psy Introduction to Psychology as a Science]<br/> '' Georgia Institute of Technology ''
+* [https://www.coursera.org/course/stats1 Statistics One]<br/> '' Princeton University ''
+* [https://www.coursera.org/course/socialpsychology Social Psychology]<br/> ''Wesleyn University ''
+* [https://www.coursera.org/learn/positive-psychology Positive Psychology]<br/> '' The University Of North Carolina at Chapel Hill '' 
+* [https://www.coursera.org/learn/influencing-people Influencing People]<br/> '' University Of Michigan ''
 |-
 | BA (Economics)
 |
-* [https://www.coursera.org/learn/food-beverage-management]<br/> ' ' IE Business School ' '
-* [https://www.coursera.org/course/money]<br/> ' ' Columbia University ' '
-* [https://www.coursera.org/course/money2]<br/> ' ' Columbia University ' '
-* [https://www.coursera.org/course/steinmicro]<br/> ' ' University Of Pennsylvania ' '
-* [https://www.coursera.org/course/macroeconomics]<br/> ' ' University Of California ' '
-* [https://www.coursera.org/learn/principles-of-macroeconomics]<br/> ' ' University Of California ' '
-* [https://www.coursera.org/learn/accounting-analytics]<br/> ' ' University Of Pennsylvania ' '
-* [https://www.coursera.org/course/whartonaccounting]<br/> ' ' University Of Pennsylvania ' '
-* [https://www.coursera.org/course/corpfinance]<br/> ' ' IESE Business School ' '
-|-
-| BA (English)
-|
-* [https://www.coursera.org/course/composition]<br/> '' Duke University''
-|-
-| BA (Sociology)
-|
-* [https://www.coursera.org/course/soc101]<br/> '' Princeton University ''
+* [https://www.coursera.org/learn/food-beverage-management Critical Perspective on Management]<br/> '' IE Business School ''
+* [https://www.coursera.org/course/money Money & Banking Part-1 ]<br/> '' Columbia University ''
+* [https://www.coursera.org/course/money2 Money & Banking Part-2 ]<br/> '' Columbia University ''
+* [https://www.coursera.org/course/steinmicro Principles of Microeconomics]<br/> '' University Of Pennsylvania ''
+* [https://www.coursera.org/course/macroeconomics Principles Of Macroeconomics]<br/> '' University Of California ''
+* [https://www.coursera.org/learn/principles-of-macroeconomics The Power of Macroeconomics: Economic Principles in the Real World]<br/> '' University Of California ''
+* [https://www.coursera.org/learn/accounting-analytics Accounting Analytics]<br/> '' University Of Pennsylvania ''
+* [https://www.coursera.org/course/whartonaccounting Introduction to Financial Accounting]<br/> '' University Of Pennsylvania ''
+* [https://www.coursera.org/course/corpfinance Corporate Finance Essentials]<br/> '' IESE Business School ''
 |-
 | Environmental Studies
 |
-* [https://www.coursera.org/course/globalenvmanangement]<br/> '' Technical University Of Denmark''
-* [https://www.coursera.org/learn/environmental-law]<br/> '' The University Of North Carolina at Chapel Hill ''
-* [https://www.coursera.org/learn/sustainable-development]<br/> '' Columbia University ''
+* [https://www.coursera.org/course/globalenvmanangement Global Environmental Management]<br/> '' Technical University Of Denmark''
+* [https://www.coursera.org/learn/environmental-law Introduction to Environmental Law and Policy]<br/> '' The University Of North Carolina at Chapel Hill ''
+* [https://www.coursera.org/learn/sustainable-development The Age of Sustainable Development]<br/> '' Columbia University ''
 |-
 | BA (Journalism)
 |
-* [https://www.coursera.org/learn/public-speaking]<br/> '' University Of Washington ''
-* [https://www.coursera.org/learn/advanced-writing]<br/> '' University Of California ''
-* [https://www.coursera.org/learn/social-imc]<br/> '' North Western University ''
+* [https://www.coursera.org/learn/public-speaking Introduction to public speaking]<br/> '' University Of Washington ''
+* [https://www.coursera.org/learn/advanced-writing Advanced Writing]<br/> '' University Of California ''
+* [https://www.coursera.org/learn/social-imc Content, Advertising & Social IMC]<br/> '' North Western University ''
 |-
 | B.Sc (Computer Science)
 |
-* [https://www.coursera.org/learn/data-manipulation]<br/> '' University Of Washington ''
-* [https://www.coursera.org/learn/html-css-javascript-for-web-developers]<br/> '' The Hong Kong University Of Science & Technology ''
-* [https://www.coursera.org/learn/java-programming]<br/> '' Duke University ''
-* [https://www.coursera.org/learn/introduction-to-software-product-management]<br/> '' University Of Alberta ''
-* [https://www.coursera.org/learn/data-science-course]<br/> '' John Hopkins University  ''
-* [https://www.coursera.org/learn/java-programming-design-principles]<br/> '' Duke University ''
-* [https://www.coursera.org/learn/machine-learning]<br/> '' Stanford University ''
-* [https://www.coursera.org/learn/python]<br/> '' University Of Michigan ''
-* [https://www.coursera.org/learn/object-oriented-java]<br/> '' University Of California at San Diego ''
-* [https://www.coursera.org/learn/introjava]<br/> '' Universidad Nacional Autonoma De Mexico ''
-* [https://www.coursera.org/learn/arduino-platform]<br/> '' University Of California at Irvine ''
-* [https://www.coursera.org/learn/html]<br/> '' University Of Michigan ''
+* [https://www.coursera.org/learn/data-manipulation Data Manipulation at Scale: Systems & Algorithms]<br/> '' University Of Washington ''
+* [https://www.coursera.org/learn/html-css-javascript-for-web-developers HTML, JSS & Javascript for Web Developers]<br/> '' The Hong Kong University Of Science & Technology ''
+* [https://www.coursera.org/learn/java-programming Java Programming : Solving Problems with Software]<br/> '' Duke University ''
+* [https://www.coursera.org/learn/introduction-to-software-product-management Introduction to Software Product Management]<br/> '' University Of Alberta ''
+* [https://www.coursera.org/learn/data-science-course A crash Course in Data Science]<br/> '' John Hopkins University  ''
+* [https://www.coursera.org/learn/java-programming-design-principles Java Programming: Principles of Software Design]<br/> '' Duke University ''
+* [https://www.coursera.org/learn/machine-learning Machine learning]<br/> '' Stanford University ''
+* [https://www.coursera.org/learn/python Programming for everybody(Getting started with python)]<br/> '' University Of Michigan ''
+* [https://www.coursera.org/learn/object-oriented-java Object oriented programming in Java]<br/> '' University Of California at San Diego ''
+* [https://www.coursera.org/learn/introjava IntroducciÃ³n a Java]<br/> '' Universidad Nacional Autonoma De Mexico ''
+* [https://www.coursera.org/learn/arduino-platform The Arduino Platform and C Programming]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/html Introduction to HTML5]<br/> '' University Of Michigan ''
 |-
 | B.Sc (Forensic Science)
 |
-* [https://www.coursera.org/course/ntufsc]<br/> '' Nayang Technological University, Singapore ''
-* [https://www.coursera.org/course/forensicaccounting]<br/> '' West Virginia University ''
+* [https://www.coursera.org/course/ntufsc Introduction to Forensic Science]<br/> '' Nayang Technological University, Singapore ''
+* [https://www.coursera.org/course/forensicaccounting Forensic Accounting & Fraud Examination]<br/> '' West Virginia University ''
 |-
 | B.Sc (Biochemistry)
 |
-* [https://www.coursera.org/course/bioinform]<br/> '' John Hopkins University ''
-* [https://www.coursera.org/learn/genetics-society]<br/> '' American Museum Of Natural History ''
-* [https://www.coursera.org/learn/bioinformatics-methods-1]<br/> '' University Of Toronto ''
-* [https://www.coursera.org/learn/bioinformatics-methods-2]<br/> '' University Of Toronto ''
-* [https://www.coursera.org/learn/genes]<br/> '' University Of Maryland at College Park ''
+* [https://www.coursera.org/course/bioinform Bioinformatics: Life Sciences on Your Computer]<br/> '' John Hopkins University ''
+* [https://www.coursera.org/learn/genetics-society Genetics and Society: A Course for Educators]<br/> '' American Museum Of Natural History ''
+* [https://www.coursera.org/learn/bioinformatics-methods-1 Bioinformatic method I ]<br/> '' University Of Toronto ''
+* [https://www.coursera.org/learn/bioinformatics-methods-2 Bioinformatic method II]<br/> '' University Of Toronto ''
+* [https://www.coursera.org/learn/genes Genes and the Human Condition (From Behavior to Biotechnology)]<br/> '' University Of Maryland at College Park ''
 |-
 | B.Sc (Biomedical Science)
 |
-* [https://www.coursera.org/course/nanotech]<br/> '' Rice University ''
-* [https://www.coursera.org/learn/physiology]<br/> '' Duke University ''
+* [https://www.coursera.org/course/nanotech Nanotechnology: The Basics]<br/> '' Rice University ''
+* [https://www.coursera.org/learn/physiology Introductory Human Physiology]<br/> '' Duke University ''
 |-
 | B.Sc (Chemistry)
 |
-* [https://www.coursera.org/learn/general-chemistry]<br/> '' Rice University ''
-* [https://www.coursera.org/learn/physical-chemistry]<br/> '' University Of Manchester ''
-* [https://www.coursera.org/learn/advanced-chemistry]<br/> '' University Of Kentucky ''
-* [https://www.coursera.org/learn/wharton-operations-analytics]<br/> '' University Of Pennsylvania ''
-* [https://www.coursera.org/learn/statistical-thermodynamics]<br/> '' University Of Minnesota ''
+* [https://www.coursera.org/learn/general-chemistry General Chemistry: Concept Development & Application]<br/> '' Rice University ''
+* [https://www.coursera.org/learn/physical-chemistry Introduction to Physical Chemistry]<br/> '' University Of Manchester ''
+* [https://www.coursera.org/learn/advanced-chemistry Advanced Chemistry]<br/> '' University Of Kentucky ''
+* [https://www.coursera.org/learn/wharton-operations-analytics Operational Analytics]<br/> '' University Of Pennsylvania ''
+* [https://www.coursera.org/learn/statistical-thermodynamics Statistical Molecular Thermodynamics]<br/> '' University Of Minnesota ''
 |-
 | B.Sc (Food Technology)
 |
-* [https://www.coursera.org/learn/food-beverage-management]<br/> '' Universita Bocconi ''
+* [https://www.coursera.org/learn/food-beverage-management Food & Beverage Management]<br/> '' Universita Bocconi ''
 |-
 | B.Sc (Zoology)
 |
-* [https://www.coursera.org/learn/physiology]<br/> '' Duke University ''
-* [https://www.coursera.org/learn/diabetes]<br/> '' University Of Copenhagen ''
-* [https://www.coursera.org/learn/synapses]<br/> '' Hebrew University Of Jerusalem ''
-* [https://www.coursera.org/learn/epidemics]<br/> '' The Pennsylvania State University ''
-* [https://www.coursera.org/learn/reproductive-health]<br/> '' North Western University ''
-* [https://www.coursera.org/learn/health-for-all]<br/> '' John Hopkins University ''
-* [https://www.coursera.org/learn/experimental-methods]<br/> '' Icahn School Of Medicine at Mount Sinai ''
-* [https://www.coursera.org/learn/global-health]<br/> '' University Of Copenhagen ''
-* [https://www.coursera.org/learn/epidemic-pandemic-outbreak]<br/> '' University Of Pittsburgh ''
-* [https://www.coursera.org/learn/ebola-virus]<br/> '' Emory University ''
-* [https://www.coursera.org/learn/teaching-evolution]<br/> '' American University Of Natural History ''
+* [https://www.coursera.org/learn/physiology Introductory Human Physiology]<br/> '' Duke University ''
+* [https://www.coursera.org/learn/diabetes Diabetes - a Global Challenge]<br/> '' University Of Copenhagen ''
+* [https://www.coursera.org/learn/synapses Synapses, Neurons and Brains]<br/> '' Hebrew University Of Jerusalem ''
+* [https://www.coursera.org/learn/epidemics Epidemics - the Dynamics of Infectious Diseases]<br/> '' The Pennsylvania State University ''
+* [https://www.coursera.org/learn/reproductive-health Introduction to Reproduction]<br/> '' North Western University ''
+* [https://www.coursera.org/learn/health-for-all Health for All Through Primary Health Care]<br/> '' John Hopkins University ''
+* [https://www.coursera.org/learn/experimental-methods Experimental Methods in Systems Biology]<br/> '' Icahn School Of Medicine at Mount Sinai ''
+* [https://www.coursera.org/learn/global-health The Challenges of Global Health]<br/> '' University Of Copenhagen ''
+* [https://www.coursera.org/learn/epidemic-pandemic-outbreak Epidemics, Pandemics and Outbreaks]<br/> '' University Of Pittsburgh ''
+* [https://www.coursera.org/learn/ebola-virus Ebola Virus Disease: An Evolving Epidemic]<br/> '' Emory University ''
+* [https://www.coursera.org/learn/teaching-evolution Evolution: A Course for Educators]<br/> '' American University Of Natural History ''
 |-
 | BA (Business Economics)
 |
-* [https://www.coursera.org/learn/introduction-to-math]<br/> '' Hebrew University Of Jerusalem ''
-* [https://www.coursera.org/learn/accounting-analytics]<br/> '' University Of Pennsylvania ''
-* [https://www.coursera.org/learn/advanced-business-strategy]<br/> '' University Of Virginia ''
-* [https://www.coursera.org/learn/advanced-calculus]<br/> '' Ohio State University ''
-* [https://www.coursera.org/learn/biostatistics]<br/> '' John Hopkins University ''
-* [https://www.coursera.org/learn/business-growth-strategy]<br/> '' University Of Virginia ''
-* [https://www.coursera.org/learn/businessinsociety]<br/> '' University Of Virginia ''
-* [https://www.coursera.org/learn/business-of-social]<br/> '' North Western University ''
-* [https://www.coursera.org/learn/business-writing]<br/> '' University Of California at Irvine ''
-* [https://www.coursera.org/learn/calculus1]<br/> '' ESSEC Business School ''
-* [https://www.coursera.org/learn/case-studies-business-analytics-accenture]<br/> '' Ohio State University ''
-* [https://www.coursera.org/learn/competitivestrategy]<br/> '' Ludwig-Maximilians-Universitat-Munchen ''
-* [https://www.coursera.org/learn/corporate-finance]<br/> '' University Of Illinois at Urbana-Chaimpaign '' 
-* [https://www.coursera.org/learn/economic-policy]<br/> '' IE Business School ''
-* [https://www.coursera.org/learn/energy-business]<br/> '' University Of Colorado System ''
-* [https://www.coursera.org/learn/entrepreneurial-thinking]<br/> '' University Of California at Irvine ''
-* [https://www.coursera.org/learn/erasmus-econometrics]<br/> '' Erasmus University Rotterdam ''
-* [https://www.coursera.org/learn/financial-engineering-1]<br/> '' Columbia University ''
-* [https://www.coursera.org/learn/financial-engineering-2]<br/> '' Columbia University '' 
-* [https://www.coursera.org/learn/foundations-business-strategy]<br/> '' University Of Virginia ''
-* [https://www.coursera.org/learn/introduccion-al-calculo]<br/> '' University Of California at Irvine ''
-* [https://www.coursera.org/learn/managingmoney]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/introduction-to-math Invitation to Mathematics]<br/> '' Hebrew University Of Jerusalem ''
+* [https://www.coursera.org/learn/accounting-analytics Accounting Analytics]<br/> '' University Of Pennsylvania ''
+* [https://www.coursera.org/learn/advanced-business-strategy Advanced Business Strategy]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/advanced-calculus Calculus Two: Sequences and Series]<br/> '' Ohio State University ''
+* [https://www.coursera.org/learn/biostatistics Mathematical Biostatistics Boot Camp ]<br/> '' John Hopkins University ''
+* [https://www.coursera.org/learn/business-growth-strategy Business Growth Strategy]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/businessinsociety New Models of Business in Society]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/business-of-social The Business of Social]<br/> '' North Western University ''
+* [https://www.coursera.org/learn/business-writing High-Impact Business Writing]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/calculus1 Calculus One]<br/> '' ESSEC Business School ''
+* [https://www.coursera.org/learn/case-studies-business-analytics-accenture Case studies in business analytics with ACCENTURE]<br/> '' Ohio State University ''
+* [https://www.coursera.org/learn/competitivestrategy Competitive Strategy]<br/> '' Ludwig-Maximilians-Universitat-Munchen ''
+* [https://www.coursera.org/learn/corporate-finance Financial Evaluation and Strategy: Corporate Finance]<br/> '' University Of Illinois at Urbana-Chaimpaign '' 
+* [https://www.coursera.org/learn/economic-policy Understanding economic policymaking]<br/> '' IE Business School ''
+* [https://www.coursera.org/learn/energy-business Fundamentals of Global Energy Business]<br/> '' University Of Colorado System ''
+* [https://www.coursera.org/learn/entrepreneurial-thinking Essentials of Entrepreneurship: Thinking & Action]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/erasmus-econometrics Econometrics: Methods and Applications]<br/> '' Erasmus University Rotterdam ''
+* [https://www.coursera.org/learn/financial-engineering-1 Financial Engineering and Risk Management Part I]<br/> '' Columbia University ''
+* [https://www.coursera.org/learn/financial-engineering-2 Financial Engineering and Risk Management Part II]<br/> '' Columbia University '' 
+* [https://www.coursera.org/learn/foundations-business-strategy Foundations of Business Strategy]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/introduccion-al-calculo Pre-Calculus]<br/> '' University Of California at Irvine ''
+* [https://www.coursera.org/learn/managingmoney Managing Your Money: MBA Insights for Undergraduates]<br/> '' University Of California at Irvine ''
 |-
 | BA (History)
 |
-* [https://www.coursera.org/learn/big-history]<br/> '' Macquire University ''
-* [https://www.coursera.org/learn/modern-world]<br/> '' University Of Virginia ''
-* [https://www.coursera.org/learn/modern-world-2]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/big-history Big History: Connecting Knowledge]<br/> '' Macquire University ''
+* [https://www.coursera.org/learn/modern-world The Modern World, Part One: Global History from 1760 to 1910]<br/> '' University Of Virginia ''
+* [https://www.coursera.org/learn/modern-world-2 The Modern World, Part Two: Global History since 1910]<br/> '' University Of Virginia ''
 |-
 | B.Sc (Physics)
 |
-* [https://www.coursera.org/learn/astro]<br/> '' University Of Arizona ''
-* [https://www.coursera.org/learn/astrobiology]<br/> '' The University Of Edinburgh ''
-* [https://www.coursera.org/learn/basic-statistics]<br/> '' University Of Amsterdam ''
-* [https://www.coursera.org/learn/big-bang]<br/> '' The University Of Tokyo ''
+* [https://www.coursera.org/learn/astro Astronomy: Exploring Time and Space]<br/> '' University Of Arizona ''
+* [https://www.coursera.org/learn/astrobiology Astrobiology and the Search for Extraterrestrial Life]<br/> '' The University Of Edinburgh ''
+* [https://www.coursera.org/learn/basic-statistics Basic Statistics]<br/> '' University Of Amsterdam ''
+* [https://www.coursera.org/learn/big-bang From the Big Bang to Dark Energy]<br/> '' The University Of Tokyo ''
 |-
 | B.Sc (Home Science)
 |
-* [https://www.coursera.org/learn/childnutrition]<br/> '' Stanford University ''
+* [https://www.coursera.org/learn/childnutrition Child Nutrition and Cooking]<br/> '' Stanford University ''
 |-
 | Poetry
 |
-* [https://www.coursera.org/learn/poetry-workshop]<br/> '' California Institute Of Arts ''
+* [https://www.coursera.org/learn/poetry-workshop Sharpened Visions: A Poetry Workshop]<br/> '' California Institute Of Arts ''
 |}
