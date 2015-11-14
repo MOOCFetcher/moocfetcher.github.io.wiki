@@ -153,3 +153,20 @@ To start off we are looking at degree programs in Delhi University and identifyi
 |
 * [https://www.coursera.org/learn/poetry-workshop Sharpened Visions: A Poetry Workshop]<br/> '' California Institute Of Arts ''
 |}
+{|
+! Course in DU
+! Similar Courses in Edx
+|-
+| BA (Philosophy)
+|
+* [https://www.edx.org/course/introduction-philosophy-god-knowledge-mitx-24-00x Introduction To Philosophy: God, Knowledge & Consciousness]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/ideas-twentieth-century-utaustinx-ut-2-02x ]<br/> ''The University Of Texas at Austin ''
+* [https://www.edx.org/course/introduction-bioethics-georgetownx-phlx101-02x Introduction To Bioethics]<br/> '' Georgetown University ''
+|-
+| BA (Psychology)
+|
+* [https://www.edx.org/course/psychology-criminal-justice-uqx-crime101x-0 The Psychology of Criminal Justice]<br/> '' The University Of Queensland ''
+* [https://www.edx.org/course/introduction-psychology-st-margarets-episcopal-school-psych101x-0 Introduction To Psychology]<br/> '' St.Margaret’s Episcopal School ''
+* [ https://www.edx.org/course/science-everyday-thinking-uqx-think101x-1  The Science Of Everyday Thinking]<br/> '' The University Of Queensland ''
+* [https://www.edx.org/course/science-happiness-uc-berkeleyx-gg101x-2 The Science Of Happiness]<br/> '' Berkley University Of California ''
+|}
