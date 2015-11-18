@@ -5,6 +5,8 @@ To start off we are looking at degree programs in Delhi University and identifyi
 === References ===
 * ''TODO: Include link to all the courses being taught at Delhi University''
 
+=== Coursera ===
+
 {|
 ! Course in DU
 ! Similar Courses on Coursera
@@ -153,9 +155,12 @@ To start off we are looking at degree programs in Delhi University and identifyi
 |
 * [https://www.coursera.org/learn/poetry-workshop Sharpened Visions: A Poetry Workshop]<br/> '' California Institute Of Arts ''
 |}
+
+=== EdX ===
+
 {|
 ! Course in DU
-! Similar Courses in Edx
+! Similar Courses in EdX
 |-
 | BA (Philosophy)
 |
