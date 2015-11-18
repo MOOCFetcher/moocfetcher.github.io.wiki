@@ -174,4 +174,85 @@ To start off we are looking at degree programs in Delhi University and identifyi
 * [https://www.edx.org/course/introduction-psychology-st-margarets-episcopal-school-psych101x-0 Introduction To Psychology]<br/> '' St.Margaret’s Episcopal School ''
 * [ https://www.edx.org/course/science-everyday-thinking-uqx-think101x-1  The Science Of Everyday Thinking]<br/> '' The University Of Queensland ''
 * [https://www.edx.org/course/science-happiness-uc-berkeleyx-gg101x-2 The Science Of Happiness]<br/> '' Berkley University Of California ''
+|-
+| BA (Economics)
+|
+* [https://www.edx.org/course/debt-sustainability-analysis-imfx-dsax Debt Sustainability Analysis]<br/> ''International Monetary Fund ''
+* [https://www.edx.org/course/financial-programming-policies-part-1-imfx-fpp-1x-0  Financial Programming & Policies Part-1: Macroeconomic Accounts & Analysis]<br/> '' International Monetary Fund ''
+* [https://www.edx.org/course/introduction-credit-risk-management-delftx-tw3421x An Introduction To Credit Risk Management]<br/> '' DelftX ''
+* [https://www.edx.org/course/financial-analysis-decision-making-tsinghuax-80512073x-0 Financial Analysis & Decision Making]<br/> '' Tsinghua University ''
+* [https://www.edx.org/course/innovation-commercialization-mitx-3-086x Innovation & Commercialization]<br/> '' Massachusetts Institute Of Techology ''
+* [https://www.edx.org/course/entrepreneurship-healthcare-emerging-harvardx-sw47-1x Enterpreunership & Health Care In Emerging Economics]<br/> '' Harvard University ''
+* [https://www.edx.org/course/career-edge-business-analysis-data-fullbridgex-career3x  Career Edge: Business Analysis & Data Analytics]<br/> '' Full Bridge University ''
+* [https://www.edx.org/course/finance-everyone-smart-tools-decision-michiganx-fin101x Finance For Everyone: Smart Tools For Decision Making]<br/> '' University Of Michigan ''
+* [https://www.edx.org/course/apr-macroeconomics-challenging-concepts-davidson-next-macapccx Macroeconomics: Challenging Concepts]<br/> '' Davidson ''
+* [https://www.edx.org/course/ma-professional-certificate-part-1-new-york-institute-finance-ma1-1x M&A Professional Certificate Part 1]<br/> '' New York Institute Of Finance ''
+* [https://www.edx.org/course/ma-professional-certificate-part-2-new-york-institute-finance-ma1-2x M&A Professional Certificate Part 2]<br/> '' New York Institute Of Finance ''
+* [https://www.edx.org/course/ma-professional-certificate-part-3-new-york-institute-finance-ma1-3x M&A Professional Certificate Part 3]<br/> '' New York Institute Of Finance ''
+* [https://www.edx.org/course/ma-professional-certificate-part-4-free-new-york-institute-finance-ma1-4x M&A Professional Certificate Part 4]<br/> '' New York Institute Of Finance ''
+* [https://www.edx.org/course/ma-professional-certificate-part-5-new-york-institute-finance-ma1-5x M&A Professional Certificate Part 5]<br/> '' New York Institute Of Finance ''
+|-
+| Environmental Studies
+|
+* [https://www.edx.org/course/making-sense-climate-science-denial-uqx-denial101x-0 Making Sense Of Climate Science Denial]<br/> '' The University Of Queensland ''
+* [https://www.edx.org/course/biology-water-health-sustainable-oecx-ph242x The Biology Of Water & Health-Sustainable Interventions]<br/> '' Open Education Consortium ''
+* [https://www.edx.org/course/apr-environmental-science-part-1-living-ricex-advenvsci-1x-0 AP Environmental Science-Part 1: The Living World]<br/> '' Rice University ''
+* [https://www.edx.org/course/introduction-water-climate-delftx-ctb3300wcx-0 Introduction To Water & Climate]<br/> '' DelftX ''
+* [https://www.edx.org/course/solar-energy-delftx-et3034x Solar Energy]<br/> '' DelftX ''
+* [https://www.edx.org/course/tropical-coastal-ecosystems-uqx-tropic101x-0 Tropical Coastal Ecosystems]<br/> '' The University Of Queensland ''
+* [https://www.edx.org/course/biology-water-health-fundamentals-oecx-ph241x-0 The Biology Of Water & Health – Fundamentals]<br/> '' Open Education Consortium ''
+* [https://www.edx.org/course/introduction-environmental-science-dartmouthx-dart-envs-02 Introduction To Environmental Science]<br/> '' Dartmouth
+* [https://www.edx.org/course/sustainability-everyday-life-chalmersx-chm002x Sustainability In Everyday Life]<br/> '' Chalmers University Of Technology ''
+* [https://www.edx.org/course/urban-water-innovations-environmental-ubcx-water201x Urban Water – Innovations For Environmental Sustainability]<br/> '' The University Of British Columbia ''
+* [https://www.edx.org/course/modeling-climate-change-uchicagox-ps280x Modeling Climate Change]<br/> '' The University Of Chicago ''
+* [https://www.edx.org/course/forests-livelihoods-developing-countries-ubcx-forest222x  Forests & Livelihoods In Developing Countries]<br/> '' The University Of British Columbia ''
+|-
+| BA (Journalism)
+|
+* [https://www.edx.org/course/journalism-social-change-uc-berkeleyx-j4sc101x-0 Journalism For Social Change]<br/> '' Berkeley University Of California ''
+* [https://www.edx.org/course/media-lit-overcoming-information-asux-mco425x Media LIT: Overcoming Information Overload]<br/> '' Arizona University ''
+* [https://www.edx.org/course/making-sense-news-hkux-hku04x-0  Making Sense Of News]<br/> ''  The University Of Hongkong ''
+|-
+| B.Sc (Computer Science)
+|
+* [https://www.edx.org/course/networks-crowds-markets-cornellx-info2040x Network, Crowds & Markets]<br/> '' Cornell University ''
+* [https://www.edx.org/course/introduction-computer-science-harvardx-cs50x Introduction To Computer Science]<br/> '' Harvard University ''
+* [https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-2 Introduction To Linux]<br/> '' Linux Foundation ''
+* [https://www.edx.org/course/introduction-cloud-computing-microsoft-inf201-13x-0 Introduction To Cloud Computing]<br/> '' Microsoft ''
+* [https://www.edx.org/course/introduction-programming-java-part-1-uc3mx-it-1-1x-0 Introduction To Programming with Java Part 1: Starting To Code with Java]<br/> '' Universidad Carlos III de Madrid ''
+* [https://www.edx.org/course/computer-graphics-uc-san-diegox-cse167x-0  Computer Graphics]<br/> '' UC San Diego ''  
+* [https://www.edx.org/course/mycs-computer-science-beginners-harveymuddx-cs001x MyCS: Computer Science For Beginners]<br/> '' Harvay Mudd College ''
+* [https://www.edx.org/course/building-cloud-apps-microsoft-azure-part-microsoft-dev202-1x-0 Building Cloud Apps with Microsoft Azure:Part 1]<br/> '' Microsoft ''
+* [https://www.edx.org/course/cs-all-introduction-computer-science-harveymuddx-cs005x CS for All: Introduction To Computer Science & Python Programming]<br/> '' Harvay Mudd College ''
+* [https://www.edx.org/course/developing-international-software-microsoft-dis50-1x Developing International Software]<br/> '' Microsoft ''
+* [https://www.edx.org/course/html5-part-1-html5-coding-essentials-w3cx-html5-1x HTML Part 1: HTML Coding Essentials & Best Practices]<br/> '' W3C ''
+* [https://www.edx.org/course/introduction-c-microsoft-dev210x Introduction To C++]<br/> '' Microsoft ''
+* [https://www.edx.org/course/programming-f-microsoft-dev207-1x Programming In F#]<br/> '' Microsoft ''
+* [https://www.edx.org/course/data-science-machine-learning-essentials-microsoft-dat203x-0 Data Science & Machine Learning Essentials]<br/> '' Microsoft ''
+* [https://www.edx.org/course/computation-structures-part-1-digital-mitx-6-004-1x2 Computational Structures Part - 1: Digital Circuits]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/text-mining-analytics-delftx-txt1x Text Mining & Analytics]<br/> '' DelftX ''
+* [https://www.edx.org/course/building-cloud-apps-microsoft-azure-part-microsoft-dev202-3x Building Cloud Apps with Microsoft Azure:Part 3]<br/> '' Microsoft ''
+* [ https://www.edx.org/course/introduction-big-data-apache-spark-uc-berkeleyx-cs100-1x Introduction To Big Data with Apache Spark]<br/> '' Berkley University Of California ''
+* [https://www.edx.org/course/introduction-java-programming-part-2-hkustx-comp102-2x Introduction To Java Programing - Part 2]<br/> ''The Hongkong University Of Science & Technology ''
+* [https://www.edx.org/course/cyberwar-surveillance-security-adelaidex-cyber101x Cyberwar, Surveillance & Security, Excel]<br/> '' University Of Adelaide ''
+* [https://www.edx.org/course/excel-upvalenciax-xls101x Excel]<br/> '' Universitat Polytecnicia De Valencia ''
+* [https://www.edx.org/course/artificial-intelligence-uc-berkeleyx-cs188-1x Artificial Intelligence]<br/> '' Berkley University Of California ''
+* [https://www.edx.org/course/cheng-xu-she-ji-ji-chu-fundamentals-pekingx-532001x Fundamentals Of Programming]<br/> '' Peking University ''
+* [https://www.edx.org/course/think-create-code-adelaidex-code101x-1 Think.Create.Code.]<br/> '' University Of Adelaide ''
+* [https://www.edx.org/course/programming-c-microsoft-dev204x-1 Programming with C#]<br/> '' Microsoft ''
+|-
+| B.Sc (Zoology)
+|
+* [https://www.edx.org/course/evolution-human-sociality-quest-origin-kyotoux-000x Evolution Of The Human Sociality:A Quest For The Origin Of Our Social Behaviour]<br/> '' Kyoto University ''
+* [https://www.edx.org/course/biologia-humana-mexicox-upevipn01x Biologia Humana]<br/> '' MexicoX ''
+* [https://www.edx.org/course/apr-biology-part-1-cell-ricex-advbio-1x-0 , AP Biology Part-1:The Cell]<br/> '' Rice University ''
+* [https://www.edx.org/course/cellular-mechanisms-brain-function-epflx-brainx-0 Cellular Mechanisms Of Brain Functions]<br/> '' EPFLx ''
+* [https://www.edx.org/course/proteins-biologys-workforce-ricex-bioc300-1x-0 Proteins:Biology Workforce]<br/> '' Rice University ''
+* [https://www.edx.org/course/human-anatomy-hkpolyux-ana101x Human Anatomy]<br/> '' The Hongkong Polytechnic University ''
+* [https://www.edx.org/course/immune-system-new-developments-research-osakaux-bio101x  The Immune System: New Developments In Research-Part 1]<br/> '' Osaka University ''
+* [https://www.edx.org/course/anatomyx-musculoskeletal-cases-harvardx-at1x Anatomy X: Musculoskeletal Cases]<br/> '' Harvard University ''
+* [https://www.edx.org/course/essential-human-biology-cells-tissues-adelaidex-humbio101x-0 Essential Human Biology:Cells & Tissues]<br/> '' The University Of Adelaide ''
+* [https://www.edx.org/course/fundamentals-neuroscience-part-1-harvardx-mcb80-1x Fundamentals Of Neuroscience:Part 1]<br/> '' Harvard University ''
+* [https://www.edx.org/course/fundamentals-neuroscience-part-2-neurons-harvardx-mcb80-2x Fundamentals Of Neuroscience:Part 2]<br/> '' Harvard University ''
 |}
+
