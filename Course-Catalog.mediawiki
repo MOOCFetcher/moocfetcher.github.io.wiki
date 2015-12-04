@@ -335,5 +335,25 @@ To start off we are looking at degree programs in Delhi University and identifyi
 * [https://www.edx.org/course/introduction-algebra-schoolyourself-algebrax Introduction To Algebra]<br/> '' School Yourself ''
 * [https://www.edx.org/course/introduction-geometry-schoolyourself-geometryx Introduction To Geometry]<br/> '' School Yourself ''
 * [https://www.edx.org/course/apr-calculus-challenging-concepts-davidson-next-calapccx AP Calculus: Challenging Concepts From Calculus AB & Calculus BC]<br/> '' Davidson ''
+|-
+| B.Sc (Statistics)
+|
+* [https://www.edx.org/course/data-analysis-take-it-max-delftx-ex101x Data Analysis: Take It To The Max()]<br/> '' DelftX ''
+* [https://www.edx.org/course/i-heart-stats-learning-love-statistics-notredamex-soc120x I “Heart” Statistics : Learning To Love Statistics]<br/> '' University Of Notre Dame ''
+* [https://www.edx.org/course/introduction-statistics-inference-uc-berkeleyx-stat2-3x Introduction To Statistics : Inference]<br/> '' Berkeley University Of California ''
+* [https://www.edx.org/course/introduction-statistics-probability-uc-berkeleyx-stat2-2x Introduction To Statistics : Probability]<br/> '' Berkeley University Of California ''
+* [https://www.edx.org/course/introduction-statistics-descriptive-uc-berkeleyx-stat2-1x Introduction To Statistics : Descriptive Statistics]<br/> '' Berkeley University Of California ''
+* [https://www.edx.org/course/explore-statistics-r-kix-kiexplorx-0 Explore Statistics With R]<br/> '' Karolinska Institutet ''
+|-
+| B.Sc (Geology)
+|
+* [https://www.edx.org/course/introduction-deep-earth-science-part-1-tokyotechx-geos101x Introduction To Deep Earth Science-Part 1]<br/> '' Tokyo Tech ''
+* [https://www.edx.org/course/introduction-seismology-di-zhen-gai-lun-pekingx-01233170x Introduction To Seismology]<br/> '' Peking University ''
+* [https://www.edx.org/course/energetic-earth-university-torontox-oee101x Our Energetic Earth]<br/> '' University Of Toronto ''
+* [https://www.edx.org/course/natural-disasters-mcgillx-atoc185x Natural Disasters]<br/> ''McGill ''
+|-
+| Spanish
+|
+* [https://www.edx.org/course/apr-spanish-language-culture-st-margarets-episcopal-school-aslcx Spanish Language & Culture]<br/> '' St. Margaret’s Episcopal School ''
 |}
 
