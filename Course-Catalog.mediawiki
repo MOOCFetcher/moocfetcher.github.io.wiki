@@ -241,6 +241,37 @@ To start off we are looking at degree programs in Delhi University and identifyi
 * [https://www.edx.org/course/think-create-code-adelaidex-code101x-1 Think.Create.Code.]<br/> '' University Of Adelaide ''
 * [https://www.edx.org/course/programming-c-microsoft-dev204x-1 Programming with C#]<br/> '' Microsoft ''
 |-
+| B.Sc (Biochemistry)
+|
+* [https://www.edx.org/course/principles-biochemistry-harvardx-mcb63x Principles Of Biochemistry]<br/> '' Harvard University ''
+* [https://www.edx.org/course/take-medicine-developing-new-drug-utaustinx-ut-4-10x Take Your Medicine:Developing New Drug Products]<br/> '' The University Of Texas At Austin ''
+* [https://www.edx.org/course/useful-genetics-part-1-how-genes-shape-ubcx-usegen-1x Useful Genitics Part 1: How Our Genes Shape Us]<br/> '' The University Of British Columbia ''
+* [https://www.edx.org/course/genomic-medicine-gets-personal-georgetownx-medx202-02x Genomic Medicine Gets Personal]<br/> '' GeorgeTown University ''
+* [https://www.edx.org/course/effects-radiation-introduction-radiation-oecx-radio101x Effect Of Radiation: An Introduction To Radiation & Radioactivity]<br/> '' Open Education Consortium ''
+* [https://www.edx.org/course/representations-hivaids-davidsonx-d002 Representatives Of HIV/AIDS]<br/> '' Davidson ''
+* [https://www.edx.org/course/medicine-digital-age-ricex-meddigx-0 Medicine In Digital Age]<br/> '' Rice University ''
+* [https://www.edx.org/course/fundamentals-clinical-trials-harvardx-hsph-hms214x Fundamentals Of Clinical Trials]<br/> '' Harvard University ''
+|-
+| B.Sc (Biomedical Sciences)
+|
+* [https://www.edx.org/course/introduction-biomedical-imaging-uqx-bioimg101x-1 Introduction To Biomedical Imaging]<br/> '' The University Of Queensland ''
+* [https://www.edx.org/course/introduction-urology-kix-kiurologyx Introduction To Urology]<br/> '' Karolinska Institutet ''
+* [https://www.edx.org/course/industrial-biotechnology-delftx-ib01x Industrial Biotechnology]<br/> '' DelftX ''
+* [https://www.edx.org/course/geng-nian-qi-zong-he-guan-li-integrated-pekingx-18001001x Integrated Health Management Strategies For Menopause]<br/> '' Peking University ''
+|-
+| B.Sc (Chemistry)
+|
+* [https://www.edx.org/course/quantum-mechanics-molecular-structures-utokyox-utokyo003x-0 Quantum Mechanisms Of Molecular Structures]<br/> '' The University Of Tokyo ''
+* [https://www.edx.org/course/chemistry-life-kyotoux-001x-0 Chemistry Of Life]<br/> '' Kyoto University ''
+* [https://www.edx.org/course/symmetry-structure-tensor-properties-mitx-3-072x Symmetry, Structure & Tensor Properties Of Materials]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/hua-xue-yu-she-hui-chemistry-society-pekingx-01034040x-0 Chemistry & Society]<br/> '' Peking University ''
+|-
+| B.Sc (Food Technology)
+|
+* [https://www.edx.org/course/science-cooking-haute-cuisine-soft-harvardx-spu27x-0 Science & Cooking: From Haute Cuisine To Soft Matter Science]<br/> '' Harvard University ''
+* [https://www.edx.org/course/shen-bian-de-ying-yang-xue-nutrition-pekingx-18000123x Nutrition Around You]<br/> '' Peking University ''
+* [https://www.edx.org/course/ethics-eating-cornellx-phil1440x The Ethics Of Eating]<br/> '' Cornell University ''
+|-
 | B.Sc (Zoology)
 |
 * [https://www.edx.org/course/evolution-human-sociality-quest-origin-kyotoux-000x Evolution Of The Human Sociality:A Quest For The Origin Of Our Social Behaviour]<br/> '' Kyoto University ''
@@ -254,5 +285,55 @@ To start off we are looking at degree programs in Delhi University and identifyi
 * [https://www.edx.org/course/essential-human-biology-cells-tissues-adelaidex-humbio101x-0 Essential Human Biology:Cells & Tissues]<br/> '' The University Of Adelaide ''
 * [https://www.edx.org/course/fundamentals-neuroscience-part-1-harvardx-mcb80-1x Fundamentals Of Neuroscience:Part 1]<br/> '' Harvard University ''
 * [https://www.edx.org/course/fundamentals-neuroscience-part-2-neurons-harvardx-mcb80-2x Fundamentals Of Neuroscience:Part 2]<br/> '' Harvard University ''
+|-
+| BA (Business Economics)
+|
+* [https://www.edx.org/course/strategy-sustainable-enterprise-iimbx-st250x Strategy & Sustainable Enterprise]<br/> '' IIMB ''
+* [https://www.edx.org/course/transforming-business-society-self-u-lab-mitx-15-671x Transforming Business, Society & Self with U.Lab]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/knowledge-management-big-data-business-hkpolyux-ise101x Knowledge Management & Big Data In Business]<br/> ''The HongKong Polytechnic University ''
+* [https://www.edx.org/course/statistics-business-i-iimbx-qm101-1x Business,Statistics For Business-1]<br/> '' IIMB ''
+* [https://www.edx.org/course/marketing-non-marketers-ubcx-marketing5501x Marketing For Non-Marketers]<br/> '' The University Of British Columbia ''
+* [https://www.edx.org/course/supply-chain-logistics-fundamentals-mitx-ctl-sc1x-0 Supply Chain & Logistics Fundamentals]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/business-its-environment-overview-oecx-bp111x Business & Its Environment: An Overview Of Business & The Role Of Finance In Business]<br/> '' Open Education Consortium ''
+* [https://www.edx.org/course/career-edge-business-analysis-data-fullbridgex-career3x  Carrier Edge: Business Analytics & Data Analytics]<br/> ''Full Bridge ''
+|-
+| BA (History)
+|
+* [https://www.edx.org/course/global-history-architecture-mitx-4-605x3 A Global History Of Architecture]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/tangible-things-discovering-history-harvardx-usw30x-0 Tangible Things: Discovering History Through Artworks, Artifacts,Scientific Specimens & The Stuff Around You]<br/> '' Harvard University ''
+|-
+| B.Sc (Physics)
+|
+* [https://www.edx.org/course/cosmology-anux-anu-astro4x Cosmology]<br/> '' Australian National University ''
+* [https://www.edx.org/course/greatest-unsolved-mysteries-universe-anux-anu-astro1x-1 Greatest Unsolved Mystery Of The Universe]<br/> '' Australian National University ''
+* [https://www.edx.org/course/violent-universe-anux-anu-astro3x The Violent Universe]<br/> '' Australian National University ''
+* [https://www.edx.org/course/atomic-optical-physics-i-part-1-mitx-8-421-1x Atomic & Optical Physics Part-1: Resonance]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/apr-physics-2-part-1-fluids-ricex-advphy2-1x-0 AP Physics 2 Part-1: Fluids & Thermodynamics]<br/> '' Rice University ''
+* [https://www.edx.org/course/math-sports-notredamex-mat150x Math In Sports]<br/> '' University Of Notre Dame ''
+* [https://www.edx.org/course/introduction-graphene-science-technology-chalmersx-chm001x Introduction To Graphene Science & Technology]<br/> '' Chalmers University Of Technology ''
+* [https://www.edx.org/course/electricity-magnetism-part-1-ricex-phys102-1x Electricity & Magnetism Part-1]<br/> '' Rice University ''
+* [https://www.edx.org/course/electricity-magnetism-part-2-ricex-phys102-2x Electricity & Magnetism Part-2]<br/> '' Rice University ''
+* [https://www.edx.org/course/introductory-physics-part-1-mechanics-snux-snu034-005-1x Introductory Physics- Part 1: Mechanics & Waves]<br/> '' Seoul National University ''
+* [https://www.edx.org/course/waves-optics-ricex-phys201x Waves & Optics]<br/> '' Rice University ''
+* [https://www.edx.org/course/effective-field-theory-mitx-8-eftx Effective Field Theory]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/mechanics-review-mitx-8-mrevx  Mechanics Review]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/relativity-astrophysics-cornellx-astro2290x Astrophysics]<br/> '' Cornell University ''
+* [https://www.edx.org/course/dynamics-mitx-2-03x Dynamics]<br/> '' Massachusetts Institute Of Technology ''
+* [https://www.edx.org/course/quantum-mechanics-quantum-computation-uc-berkeleyx-cs-191x Quantum Mechanics & Quantum Computation]<br/> '' Berkeley University Of California ''
+* [https://www.edx.org/course/hypersonics-shock-waves-scramjets-uqx-hypers301x-0 Hypersonics- From Shock waves To Scramjets]<br/> '' The University Of Queensland ''
+* [https://www.edx.org/course/thermodynamics-iitbombayx-me209-1x-0 Thermodynamics]<br/> '' IIT Bombay ''
+* [https://www.edx.org/course/astrophysics-exploring-exoplanets-anux-anu-astro2x-0 Astrophysics:Exploring Planets]<br/> Australian National University ''
+* [https://www.edx.org/course/hydraulics-shui-li-xue-tsinghuax-hyd1-1x Hydraulics]<br/> '' Tsinghua University ''
+|-
+| B.Sc (Maths)
+|
+* [https://www.edx.org/course/shu-ju-jie-gou-yu-suan-fa-di-yi-bu-fen-pekingx-04830050x Data Algorithms Part-1]<br/> '' Peking University ''
+* [https://www.edx.org/course/shu-ju-jie-gou-yu-suan-fa-di-er-bu-fen-pekingx-04830050-2x Data Algorithms Part-2]<br/> '' Peking University ''
+* [https://www.edx.org/course/applications-linear-algebra-part-1-davidsonx-d003x-1 Applications Of Linear Algebra Part-1]<br/> '' Davidson ''
+* [https://www.edx.org/course/applications-linear-algebra-part-2-davidsonx-d003x-2 Applications Of Linear Algebra Part-2]<br/> '' Davidson ''
+* [https://www.edx.org/course/effective-thinking-through-mathematics-utaustinx-ut-9-01x Effective Thinking Through Mathematics]<br/> '' The University Of Texas At Austin ''
+* [https://www.edx.org/course/introduction-algebra-schoolyourself-algebrax Introduction To Algebra]<br/> '' School Yourself ''
+* [https://www.edx.org/course/introduction-geometry-schoolyourself-geometryx Introduction To Geometry]<br/> '' School Yourself ''
+* [https://www.edx.org/course/apr-calculus-challenging-concepts-davidson-next-calapccx AP Calculus: Challenging Concepts From Calculus AB & Calculus BC]<br/> '' Davidson ''
 |}
 
